@@ -1,0 +1,346 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7f0;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+header {
+    background: linear-gradient(135deg, #426b45, #79a66a);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header p {
+    margin: 8px 0 15px;
+}
+
+/* =====================================
+   MENU DE NAVEGACION
+===================================== */
+
+nav {
+    margin-top: 15px;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-list li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.nav-list li a:hover {
+    background-color: #315335;
+}
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    min-height: 300px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #426b45;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #426b45;
+}
+
+/* =====================================
+   IMAGENES GENERALES
+===================================== */
+.hero{
+    text-align: center;
+    padding: 30px;
+}
+.hero img{
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Imágenes de portada */
+main section img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 15px auto;
+}
+
+/* =====================================
+   PRODUCTOS - TARJETAS FLEXBOX
+===================================== */
+
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.producto {
+    flex: 1 1 240px;
+    max-width: 300px;
+    padding: 18px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 0 auto 12px;
+}
+
+.producto h3 {
+    margin-top: 10px;
+}
+
+.producto p {
+    font-size: 15px;
+}
+main section video{
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+}
+
+.video{
+    text-align: center;
+    padding: 30px 10px;
+}
+.video iframe{
+    width: 100px;
+    max-width: 560px;
+    aspect-ratio: 16/9;
+    height: auto;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+} 
+iframe{
+    min-height: 300px;
+    border: none;
+}
+
+/*Contacto */
+.contacto{
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.contacto h2 {
+    text-align: center;
+}
+
+.contacto p {
+    text-align: center;
+}
+
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contacto label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.contacto input,
+.contacto textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.contacto textarea {
+    resize: vertical;
+}
+
+.contacto button {
+    margin-top: 10px;
+    padding: 12px;
+    background-color: #426b45;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.contacto input:focus,
+.contacto textarea:focus {
+    outline: 2px solid #79a66a;
+    border-color: #426b45;
+}
+
+.contacto button:hover {
+    background-color: #315335;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+    .contacto {
+        margin: 15px;
+        padding: 18px;
+    }
+}
+
+/* Botones */
+button {
+    padding: 12px 18px;
+    background-color: #426b45;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #315335;
+}
+
+/* Pie de pagina */
+footer{
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 20px 15px;
+    margin-top: 30px;
+}
+footer p{
+    margin: 0;
+}
+
+/* Diseño responsive */
+@media(max-width: 600px){
+    header h1{
+        font-size: 1.6rem;
+    }
+    .nav-list{
+        flex-direction: column;
+        gap: 5px;
+    }
+    .nav-list li{
+        width: 100%;
+    }
+    .nav-list li a{
+        padding: 10px;
+    }
+    main{
+        width: 92px;
+        margin: 20px auto;
+    }
+    .productos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .producto {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .producto img {
+        height: 180px;
+    }
+
+    .hero{
+        padding: 12px;
+    }
+    .resenas{
+        grid-template-columns: 1fr;
+    }
+    .contacto {
+        margin: 15px auto;
+        padding: 18px;
+    }
+
+    iframe {
+        min-height: 220px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+}
